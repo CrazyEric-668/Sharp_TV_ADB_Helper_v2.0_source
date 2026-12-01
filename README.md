@@ -3,6 +3,7 @@ Sharp TV ADB Helper（夏普电视 ADB 助手）
 一个免 Root、免 ADB 的安卓电视工具 App，用来帮助夏普智能电视（已实测 LCD-60SU475A，Android 6.0）打开 USB 调试 / 开发者选项。
 
 背景
+
 部分夏普电视（如 LCD-60SU475A、SF475A、SU470A 等 MStar/富士康方案机型）在系统设置里隐藏了开发者选项入口，网络上常见的"连点版本号""工程模式找 ADB 开关"等方法在这些机型上无效。
 实测发现：这些电视的系统设置 App（com.android.settings）其实还在，只是桌面没有入口。本工具通过枚举系统 Activity，找到并直接启动系统设置页，从而进入开发者选项打开 USB 调试。
 
